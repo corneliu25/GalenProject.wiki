@@ -1,5 +1,7 @@
 Welcome to the GalenProject wiki!
 
+This project/software has also a DOI : http://doi.org/10.5281/zenodo.154127. 
+
 Multispectral imaging is an important technique for improving the readability of written or printed text where the letters have faded, either due to deliberate erasing or simply due to the ravages of time. Often the text can be read simply by looking at individual wavelengths, but in some cases the images need further enhancement to maximise the chances of reading the text. There are many possible enhancement techniques and this software implements a dimensionality reduction method entitled Canonical Variates Analysis method for image processing. 
 
 The software reads a number of multispectral images - 8 bit files - located in ImageJ directory software (https://imagej.nih.gov/ij/), applies the Canonical Variates Analysis algorithm and produces a number of enhanced colour images using the produced 8 bit grayscale images.  The software is using the GSL GNU and OpenCV libraries and it was written for MAC OS X - Yosemite but with minor modifications should run on any platforms.
