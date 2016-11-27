@@ -25,7 +25,7 @@ g++ -I"$Name_of_your_computer_here/opt/local/lib" -dynamiclib -lopencv_highgui -
 
 
 4) HelloWorldcva.java calls Matlab software in order to run the Canonical Variates Analysis implemented in Matlab in the file do_canonical_variatescva3.m.  The Matlab code was written by Prof Geoff Bohling - March 2006 from the University of Kansas, US 
-and further modified by Dr William Sellers, University of 
+and further modified by Dr William Sellers, University of Manchester, UK.
 
 5) do_canonical_variatescva3.m file implementing the Canonical Variates Analysis method
 written by Geoff Bohling - March 2006, from the University of Kansas, US. 
