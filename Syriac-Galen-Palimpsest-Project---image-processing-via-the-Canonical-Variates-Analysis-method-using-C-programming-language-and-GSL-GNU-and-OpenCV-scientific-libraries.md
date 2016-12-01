@@ -12,8 +12,7 @@ Please acknowledge the project financed by AHRC of UK and Mr Corneliu Arsene if 
 
 Technical details (not to be confused by the name of the files):
 
-1) The Dimensionality_Reduction_Task.java and Dimensionality_Reduction_Task.class files must be put in the subdirectory ImageJ/Plugins/Tools
-ImageJ software can be downloaded from here https://imagej.nih.gov/ij/
+1) The Dimensionality_Reduction_Task.java and Dimensionality_Reduction_Task.class files must be put in the subdirectory ImageJ/Plugins/Tools .   ImageJ software can be downloaded from here https://imagej.nih.gov/ij/
 
 2) The rest of the files must be put in the ImageJ directory: HelloWorld.c , HelloWorld.o , libhelloworld.jnilib , ClassManuscript.txt  , ClassOverwriting.txt , ClassUnderwriting.txt , ClassBothUO.txt , HelloWorld.h , HelloWorld.class , HelloWorldcva.java , HelloWorld.class , HelloWorld.java 
 
@@ -24,8 +23,7 @@ g++ -I"$Name_of_your_computer_here/Library/Java/JavaVirtualMachines/jdk1.7.0_71.
 g++ -I"$Name_of_your_computer_here/opt/local/lib" -dynamiclib -lopencv_highgui -lopencv_imgcodecs -lopencv_imgproc -lopencv_core -lopencv_features2d -lopencv_flann   -lgsl -o  libhelloworld.jnilib  HelloWorld.o
 
 
-4) HelloWorldcva.java calls Matlab software in order to run the Canonical Variates Analysis implemented in Matlab in the file do_canonical_variatescva3.m.  The Matlab code was written by Prof Geoff Bohling - March 2006 from the University of Kansas, US 
-and further modified by Dr William Sellers, University of Manchester, UK to produce grayscale images.
+4) HelloWorldcva.java calls Matlab software in order to run the Canonical Variates Analysis implemented in Matlab in the file do_canonical_variatescva3.m.  The Matlab code was written by Prof Geoff Bohling - March 2006 from the University of Kansas, US and further modified by Dr William Sellers, University of Manchester, UK to produce grayscale images.
 
 5) do_canonical_variatescva3.m file implementing the Canonical Variates Analysis method
 written by Geoff Bohling - March 2006, from the University of Kansas, US. 
